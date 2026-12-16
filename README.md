@@ -4,6 +4,8 @@ I build and study AI agents. In banking, I led the design of a credit review age
 
 [Research website](https://fangnster.github.io/) · [中文主页](https://fangnster.github.io/zh/) · [Papers and granted patents](https://fangnster.github.io/publications/)
 
+[Research notes](https://fangnster.github.io/notes/) · [RSS](https://fangnster.github.io/rss.xml) · [ORCID](https://orcid.org/0009-0007-7916-1171)
+
 ## Questions I’m working on
 
 - [AgentRSI](https://fangnster.github.io/research/agent-rsi/) — Can a coding agent improve the rule it uses to learn from mistakes? I compare three approaches on unfamiliar tasks under the same budget.
