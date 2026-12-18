@@ -1,10 +1,10 @@
-# Ning Fang, PhD · 方宁
+# Ning Fang
 
 **AI Researcher · AI Architect · Agentic AI · FinTech**
 
 I study how AI agents learn from experience and make financial decisions. At CCB FinTech, I led the design of a credit review agent used in production and the firm's work on a national research project in interbank trading.
 
-[Website](https://fangnster.github.io/) · [中文介绍](README.zh.md) · [LinkedIn](https://www.linkedin.com/in/ning-fang-6049a747/) · [Papers & patents](https://fangnster.github.io/publications/) · [ORCID](https://orcid.org/0009-0007-7916-1171)
+[Website](https://fangnster.github.io/) · [Simplified Chinese](README.zh.md) · [LinkedIn](https://www.linkedin.com/in/ning-fang-6049a747/) · [Papers & patents](https://fangnster.github.io/publications/) · [ORCID](https://orcid.org/0009-0007-7916-1171)
 
 ## Featured research
 
@@ -32,7 +32,7 @@ Across 14 daily checks, every eligible record mapped to a market, with up to **1
 
 ## Engineering projects
 
-- [AuditAI](https://github.com/fangnster/audit-ai-platform/tree/codex/auditai-task-http) helps auditors trace findings to source documents and ties approvals to the exact draft reviewed.
+- [AuditAI](https://github.com/fangnster/audit-ai-platform/blob/main/README.en.md) helps auditors trace findings to source documents and ties approvals to the exact draft reviewed.
 - [SolonAI](https://github.com/fangnster/SolonAI) brings research, strategy and risk agents together to help users evaluate their portfolios and compare DeFi opportunities on Solana.
 - [SkillSeal](https://github.com/fangnster/skillseal) explores how creators can distribute and license AI skills and how buyers can verify the version they purchased.
 - [ApplyMentor](https://github.com/fangnster/applymentor) helps recruiters assess candidates through published work and lets job seekers prepare applications locally.

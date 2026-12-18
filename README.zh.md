@@ -1,4 +1,4 @@
-# 方宁 · Ning Fang, PhD
+# 方宁 · Ning Fang
 
 **AI 研究员 · AI 架构师 · 智能体 · 金融科技**
 
@@ -14,25 +14,25 @@
 
 在两批模拟实验中，替换部分练习样本后，学习者**在新环境中表现更好，在原环境中得分却有所下降**。固定选样规则也出现了这一现象，因此还不能把迁移表现的改善单独归因于递归自我改进。
 
-[![第 296 轮实验。蓝色表示迁移得分上升，棕色表示原环境得分下降。](https://raw.githubusercontent.com/fangnster/AgentRSI/main/experiments/296/tradeoff.png)](https://github.com/fangnster/AgentRSI/tree/main/experiments/296)
+[![第 296 轮实验。蓝色表示迁移得分上升，棕色表示原环境得分下降。](https://raw.githubusercontent.com/fangnster/AgentRSI/main/experiments/296/tradeoff-zh.png)](https://github.com/fangnster/AgentRSI/blob/main/experiments/296/README.zh.md)
 
-在另一项覆盖 [1,536 个模拟环境的实验](https://github.com/fangnster/AgentRSI/tree/main/experiments/283)中，更换样本和反馈扰动后，事后选出的学习历史相对随机选择的优势估计只保留了 **8.5%**，95% 区间包含零（−5.9% 至 23%）。这些发现能否推广到陌生代码库，仍需检验。
+在另一项覆盖 [1,536 个模拟环境的实验](https://github.com/fangnster/AgentRSI/blob/main/experiments/283/README.zh.md)中，更换样本和反馈扰动后，事后选出的学习历史相对随机选择的优势估计只保留了 **8.5%**，95% 区间包含零（−5.9% 至 23%）。这些发现能否推广到陌生代码库，仍需检验。
 
-[研究介绍](https://fangnster.github.io/zh/research/agent-rsi/) · [第 296 轮实验](https://github.com/fangnster/AgentRSI/tree/main/experiments/296) · [汇总数据](https://github.com/fangnster/AgentRSI/blob/main/experiments/296/tradeoff.csv) · [编程智能体评测方案](https://github.com/fangnster/AgentRSI/tree/main/protocol)
+[研究介绍](https://fangnster.github.io/zh/research/agent-rsi/) · [第 296 轮实验](https://github.com/fangnster/AgentRSI/blob/main/experiments/296/README.zh.md) · [汇总数据](https://github.com/fangnster/AgentRSI/blob/main/experiments/296/tradeoff.csv) · [编程智能体评测方案](https://github.com/fangnster/AgentRSI/blob/main/protocol/README.zh.md)
 
 ### Polymarket · 钱包的交易到底有多分散？
 
 一次历史回放中，36 笔模拟成交分属 36 个市场，但**其中 12 笔只涉及 4 场比赛**。每场限一笔后，模拟成交从 **36 笔降至 28 笔**。要进一步判断实际风险敞口，还需要结合持仓规模和方向。
 
-[![四场比赛的模拟成交从 12 笔减少到 4 笔，其他 24 笔不变。](https://raw.githubusercontent.com/fangnster/Polymarket-Research/main/event-overlap/event-overlap.png)](https://github.com/fangnster/Polymarket-Research/tree/main/event-overlap)
+[![四场比赛的模拟成交从 12 笔减少到 4 笔，其他 24 笔不变。](https://raw.githubusercontent.com/fangnster/Polymarket-Research/main/event-overlap/event-overlap-zh.png)](https://github.com/fangnster/Polymarket-Research/blob/main/event-overlap/README.zh.md)
 
 连续 14 次每日核查中，单次最多核查约 109 万条记录，所有合格记录都能映射到市场。相关市场是否正确归入同一事件，还要另行核查。
 
-[研究介绍](https://fangnster.github.io/zh/research/polymarket/) · [回放分析](https://github.com/fangnster/Polymarket-Research/tree/main/event-overlap) · [订单簿示例](https://github.com/fangnster/Polymarket-Research/tree/main/order-book-example) · [数据质量](https://github.com/fangnster/Polymarket-Research/tree/main/data-quality)
+[研究介绍](https://fangnster.github.io/zh/research/polymarket/) · [回放分析](https://github.com/fangnster/Polymarket-Research/blob/main/event-overlap/README.zh.md) · [订单簿示例](https://github.com/fangnster/Polymarket-Research/blob/main/order-book-example/README.zh.md) · [数据质量](https://github.com/fangnster/Polymarket-Research/blob/main/data-quality/README.zh.md)
 
 ## 工程项目
 
-- [AuditAI](https://github.com/fangnster/audit-ai-platform/tree/codex/auditai-task-http) 帮助审计人员将发现追溯到原始材料，把审批记录绑定到实际复核的报告版本。
+- [AuditAI](https://github.com/fangnster/audit-ai-platform/blob/main/README.md) 帮助审计人员将发现追溯到原始材料，把审批记录绑定到实际复核的报告版本。
 - [SolonAI](https://github.com/fangnster/SolonAI) 通过投研、策略和风控智能体，帮助用户分析持仓、比较 Solana 上的 DeFi 机会并识别风险。
 - [SkillSeal](https://github.com/fangnster/skillseal) 探索 AI 技能的分发、授权与结算，让买方可以核对购买的具体版本。
 - [ApplyMentor](https://github.com/fangnster/applymentor) 帮助招聘方通过论文和代码了解候选人，也支持求职者在本地准备申请材料。
