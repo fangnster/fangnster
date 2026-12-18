@@ -1,4 +1,4 @@
-# Ning Fang, PhD · 方宁博士
+# Ning Fang · 方宁
 
 I build and study AI agents. In banking, I led the design of a credit review agent that lets reviewers trace a claim in a draft report back to the underlying documents. I’m now studying how coding agents decide which lessons to carry from one project to the next.
 
