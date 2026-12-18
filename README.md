@@ -2,7 +2,7 @@
 
 **AI Researcher · AI Architect · Agentic AI · FinTech**
 
-I study how AI agents learn from experience and make financial decisions. At CCB FinTech, I led the design of a credit review agent used in production and the firm's work on a national research project in interbank trading.
+I study how AI agents learn from experience and support financial decisions. I led the design of a credit review agent now used in production and headed a team studying how AI can support interbank trading as part of a national research project.
 
 [Website](https://fangnster.github.io/) · [Simplified Chinese](README.zh.md) · [LinkedIn](https://www.linkedin.com/in/ning-fang-6049a747/) · [Papers & patents](https://fangnster.github.io/publications/) · [ORCID](https://orcid.org/0009-0007-7916-1171)
 
@@ -39,7 +39,7 @@ Across 14 daily checks, every eligible record mapped to a market, with up to **1
 
 ## Research & experience
 
-Over 20 years in technology, my work has spanned cognitive models of text comprehension, semantic search and enterprise AI architecture. My doctoral research at Shanghai University explored how context shapes comprehension. I later conducted postdoctoral research at NUS and NTU.
+My 20+ years in technology span cognitive modeling, semantic search and enterprise AI architecture. My doctoral research explored how context shapes text comprehension. I went on to study semantic search as a postdoctoral researcher.
 
 Of my five granted Chinese invention patents, [the one on keyword extraction](https://patents.google.com/patent/CN101067808B/en) had 34 citing patent families listed by Google Patents in December 2026.
 
