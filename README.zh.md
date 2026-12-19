@@ -2,7 +2,7 @@
 
 **AI 研究员 · AI 架构师 · 智能体 · 金融科技**
 
-我研究智能体如何从经验中学习，以及如何辅助金融决策。我主导设计了已投入生产的信贷审查智能体，也曾带队参与国家级科研项目，研究如何用人工智能辅助银行间资金交易。
+我研究智能体如何从经验中学习，以及如何辅助金融决策。我负责信贷审查智能体的架构与流程设计，也曾带队参与国家级科研项目，研究如何用人工智能辅助银行间资金交易。
 
 [中文主页](https://fangnster.github.io/zh/) · [English](README.md) · [LinkedIn](https://www.linkedin.com/in/ning-fang-6049a747/) · [论文与专利](https://fangnster.github.io/zh/publications/) · [ORCID](https://orcid.org/0009-0007-7916-1171)
 
@@ -43,7 +43,7 @@
 
 五项获授权的中国发明专利中，[文本关键词提取方法](https://patents.google.com/patent/CN101067808B/zh)在 2026 年 12 月查阅 Google Patents 时列有 34 个引用专利族。
 
-[银行智能体](https://fangnster.github.io/zh/research/ai-agents/) · [WWW Companion 2025 论文](https://doi.org/10.1145/3701716.3715248) · [研究笔记](https://fangnster.github.io/zh/notes/)
+[银行智能体](https://fangnster.github.io/zh/research/ai-agents/) · [研究笔记](https://fangnster.github.io/zh/notes/)
 
 **技术方向** · 大语言模型、智能体评测、知识图谱、分布式系统、MLOps、量化研究、Web3 与 DeFi。常用 Python、Rust、TypeScript、PostgreSQL 和 Redis。
 

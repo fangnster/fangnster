@@ -2,7 +2,7 @@
 
 **AI Researcher · AI Architect · Agentic AI · FinTech**
 
-I study how AI agents learn from experience and support financial decisions. I led the design of a credit review agent now used in production and headed a team studying how AI can support interbank trading as part of a national research project.
+I study how AI agents learn from experience and support financial decisions. I designed the architecture and workflow for a credit review agent and headed a team studying how AI can support interbank trading as part of a national research project.
 
 [Website](https://fangnster.github.io/) · [Simplified Chinese](README.zh.md) · [LinkedIn](https://www.linkedin.com/in/ning-fang-6049a747/) · [Papers & patents](https://fangnster.github.io/publications/) · [ORCID](https://orcid.org/0009-0007-7916-1171)
 
@@ -43,7 +43,7 @@ My 20+ years in technology span cognitive modeling, semantic search and enterpri
 
 Of my five granted Chinese invention patents, [the one on keyword extraction](https://patents.google.com/patent/CN101067808B/en) had 34 citing patent families listed by Google Patents in December 2026.
 
-[Banking AI](https://fangnster.github.io/research/ai-agents/) · [WWW Companion 2025 paper](https://doi.org/10.1145/3701716.3715248) · [Research notes](https://fangnster.github.io/notes/) · [RSS](https://fangnster.github.io/rss.xml)
+[Banking AI](https://fangnster.github.io/research/ai-agents/) · [Research notes](https://fangnster.github.io/notes/) · [RSS](https://fangnster.github.io/rss.xml)
 
 **Technical focus** · LLMs, agent evaluation, knowledge graphs, distributed systems, MLOps, quantitative research, Web3 and DeFi. I work with Python, Rust, TypeScript, PostgreSQL and Redis.
 
