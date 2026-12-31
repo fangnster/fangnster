@@ -35,7 +35,7 @@
 - [AuditAI](https://github.com/fangnster/audit-ai-platform/blob/main/README.md) 帮助审计人员将发现追溯到原始材料，把审批记录绑定到实际复核的报告版本。
 - [SolonAI](https://github.com/fangnster/SolonAI) 通过投研、策略和风控智能体，帮助用户分析持仓、比较 Solana 上的 DeFi 机会并识别风险。
 - [SkillSeal](https://github.com/fangnster/skillseal) 探索 AI 技能的分发、授权与结算，让买方可以核对购买的具体版本。
-- [ApplyMentor](https://github.com/fangnster/applymentor) 帮助招聘方通过论文和代码了解候选人，也支持求职者在本地准备申请材料。
+- **[千里策 Pro 与伯乐眼 Pro](https://fangnster.pages.dev/zh/projects/applymentor/)** · Pro 版私测中。求职者核对远程岗位的居住地限制，按经历改简历、练面试。招聘方从论文和代码核对个人贡献，再决定怎么问。[对照豆包、Teal、Autumn 和 DINQ](https://fangnster.pages.dev/zh/projects/applymentor/#compare) · [社区版源码](https://github.com/fangnster/applymentor)
 
 ## 研究与技术经历
 

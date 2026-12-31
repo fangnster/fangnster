@@ -35,7 +35,7 @@ Across 14 daily checks, every eligible record mapped to a market, with up to **1
 - [AuditAI](https://github.com/fangnster/audit-ai-platform/blob/main/README.en.md) helps auditors trace findings to source documents and ties approvals to the exact draft reviewed.
 - [SolonAI](https://github.com/fangnster/SolonAI) brings research, strategy and risk agents together to help users evaluate their portfolios and compare DeFi opportunities on Solana.
 - [SkillSeal](https://github.com/fangnster/skillseal) explores how creators can distribute and license AI skills and how buyers can verify the version they purchased.
-- [ApplyMentor](https://github.com/fangnster/applymentor) helps recruiters assess candidates through published work and lets job seekers prepare applications locally.
+- **[ApplyMentor Pro and SkillLens Pro](https://fangnster.pages.dev/projects/applymentor/)** · In the Pro preview, job seekers check remote work restrictions and practise interviews around a real project. Recruiters trace a technical claim to a paper or code change before reaching out. [Compare with Teal, Doubao, Autumn and DINQ](https://fangnster.pages.dev/projects/applymentor/#compare) · [Community source](https://github.com/fangnster/applymentor)
 
 ## Research & experience
 
