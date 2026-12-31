@@ -32,10 +32,24 @@ Across 14 daily checks, every eligible record mapped to a market, with up to **1
 
 ## Engineering projects
 
+### [ApplyMentor Pro and SkillLens Pro](https://fangnster.pages.dev/projects/applymentor/) · Paid editions in private testing
+
+ApplyMentor Pro checks remote eligibility and helps tailor résumés and practise interviews. The first listing appeared in **0.47–1.13 seconds** across three fresh local searches. SkillLens Pro helps recruiters trace individual contributions to code and papers.
+
+| Top five per role · 12 engineering roles | SkillLens Pro | DINQ GitHub search |
+| --- | ---: | ---: |
+| Distinct accounts with relevant code | **19** | 3 |
+| Median time to return five results | 13.62 s | **3.57 s** |
+
+Excluding all prior lists left one new match for SkillLens and none for DINQ. In the earlier test, SkillLens Pro and Autumn each covered **49/72 roles**. These internal samples overlap and measure technical evidence only.
+
+[Results and methods](https://fangnster.pages.dev/projects/applymentor/#compare) · [Ask about Pro](https://fangnster.pages.dev/opportunities/)
+
+### Other projects
+
 - [AuditAI](https://github.com/fangnster/audit-ai-platform/blob/main/README.en.md) helps auditors trace findings to source documents and ties approvals to the exact draft reviewed.
 - [SolonAI](https://github.com/fangnster/SolonAI) brings research, strategy and risk agents together to help users evaluate their portfolios and compare DeFi opportunities on Solana.
 - [SkillSeal](https://github.com/fangnster/skillseal) explores how creators can distribute and license AI skills and how buyers can verify the version they purchased.
-- **[ApplyMentor Pro and SkillLens Pro](https://fangnster.pages.dev/projects/applymentor/)** · In the Pro preview, job seekers check remote work restrictions and practise interviews around a real project. Recruiters trace a technical claim to a paper or code change before reaching out. [Compare with Teal, Doubao, Autumn and DINQ](https://fangnster.pages.dev/projects/applymentor/#compare) · [Community source](https://github.com/fangnster/applymentor)
 
 ## Research & experience
 
