@@ -32,7 +32,7 @@ Across 14 daily checks, every eligible record mapped to a market, with up to **1
 
 ## Engineering projects
 
-### [ApplyMentor Pro and SkillLens Pro](https://fangnster.pages.dev/projects/applymentor/) · Paid editions in private testing
+### [ApplyMentor Pro and SkillLens Pro](https://applymentor.com/?lang=en&utm_source=github) · Paid editions in private testing
 
 ApplyMentor Pro checks remote eligibility and helps tailor résumés and practise interviews. The first listing appeared in **0.47–1.13 seconds** across three fresh local searches. SkillLens Pro helps recruiters trace individual contributions to code and papers.
 
@@ -43,7 +43,7 @@ ApplyMentor Pro checks remote eligibility and helps tailor résumés and practis
 
 Excluding all prior lists left one new match for SkillLens and none for DINQ. In the earlier test, SkillLens Pro and Autumn each covered **49/72 roles**. These internal samples overlap and measure technical evidence only.
 
-[Results and methods](https://fangnster.pages.dev/projects/applymentor/#compare) · [Ask about Pro](https://fangnster.pages.dev/opportunities/)
+[Find jobs](https://applymentor.com/?lang=en&utm_source=github#/web-seeker) · [Find talent](https://applymentor.com/?lang=en&utm_source=github#/web-recruit) · [Results and methods](https://fangnster.pages.dev/projects/applymentor/#compare) · [Ask about Pro](https://fangnster.pages.dev/opportunities/)
 
 ### Other projects
 

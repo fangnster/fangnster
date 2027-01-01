@@ -32,7 +32,7 @@
 
 ## 工程项目
 
-### [千里策 Pro 与伯乐眼 Pro](https://fangnster.pages.dev/zh/projects/applymentor/) · 付费版私测
+### [千里策 Pro 与伯乐眼 Pro](https://applymentor.com/?lang=zh&utm_source=github) · 付费版私测
 
 千里策 Pro 帮求职者核对远程岗位限制、改简历和练面试。本机三次首次检索，首张职位卡用时 **0.47–1.13 秒**。伯乐眼 Pro 帮招聘方从代码和论文核实个人贡献。
 
@@ -43,7 +43,7 @@
 
 排除历次名单后新增账号为 1 比 0。此前对照中，伯乐眼 Pro 和 Autumn 都命中 **49/72 岗**。两组样本重叠，内部复测只核对技术贡献。
 
-[实测数据与方法](https://fangnster.pages.dev/zh/projects/applymentor/#compare) · [咨询 Pro 私测](https://fangnster.pages.dev/zh/opportunities/)
+[找工作](https://applymentor.com/?lang=zh&utm_source=github#/web-seeker) · [找人才](https://applymentor.com/?lang=zh&utm_source=github#/web-recruit) · [实测数据与方法](https://fangnster.pages.dev/zh/projects/applymentor/#compare) · [咨询 Pro 私测](https://fangnster.pages.dev/zh/opportunities/)
 
 ### 其他项目
 
